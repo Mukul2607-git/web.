@@ -1,0 +1,6 @@
+{
+  "name": "Webzyo Logo Studio",
+  "description": "An interactive Instagram logo presentation, customization, and live profile preview studio for Webzyo web design agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
